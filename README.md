@@ -2,7 +2,7 @@
 
 # Kanav Jain
 
-Product lead and engineer. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own.
+Product builder and researcher. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own.
 
 <p>
   <a href="https://kanav.net">kanav.net</a> ·
