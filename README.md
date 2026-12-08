@@ -2,12 +2,14 @@
 
 # Kanav Jain
 
-Product builder and researcher. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own.
+Independent product builder and researcher. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own. They share one aim: turning burdens people carry alone into shared tools that last.
 
 <p>
   <a href="https://kanav.net">kanav.net</a> ·
   <a href="https://thecrumple.zone">The Crumple Zone</a> ·
   <a href="https://ethotechnics.org">Ethotechnics</a> ·
+  <a href="https://nextconsensus.com">NextConsensus</a> ·
+  <a href="https://joinandwise.com">Andwise</a> ·
   <a href="https://x.com/kanavjain">X</a>
 </p>
 
@@ -57,10 +59,11 @@ Refract is the open-source observation engine behind part of this workflow.
 
 ## Other projects
 
-- [Refract](https://github.com/zz-plant/refract): typed change events from wiki revision histories. AGPL-3.0.
+- [Refract](https://github.com/refract-org/refract): typed change events from wiki revision histories. AGPL-3.0.
 - [Whether](https://whether.work): weekly hiring, spend and fundraising guidance from U.S. rate and credit data.
 - [Ethotechnics](https://ethotechnics.org): draft standards and tools for correcting automated systems after deployment.
-- [The Crumple Zone](https://thecrumple.zone): essays on who pays when institutions get people wrong.
+- [ism.wiki](https://ism.wiki): every lasting wording of a Wikipedia article's first sentence, dated, beside other languages and what AI models say.
+- [The Crumple Zone](https://thecrumple.zone): essays on who pays when institutions fail people, and how to make them change.
 
 Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookkit](https://github.com/zz-plant/bookkit), [ci-guards](https://github.com/zz-plant/ci-guards), [cite-checker](https://github.com/zz-plant/cite-checker), [rendered-prose-lint](https://github.com/zz-plant/rendered-prose-lint), [astro-git-revisions](https://github.com/zz-plant/astro-git-revisions) and [fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair).
 
@@ -68,13 +71,13 @@ Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookki
 
 ## Background
 
-- **Andwise** (2022–24) — co-founder and CEO. Software that read a physician's employment contract and flagged the clauses worth negotiating, with a named reviewer behind every analysis. Raised $240K and reached 1,200+ physician users and a 700-member community; wound down in 2024.
-- **Transcarent** (2021–22) — Director of Product, Care Experiences. Directed four specialty-care programs: Surgery, Everyday Urgent Care, Behavioral Health and Oncology Care.
-- **CancerCompass** (2019–21) — first product and technical hire at a Cancer Treatment Centers of America venture; led a 14-person R&D team. The platform served 30MM annual visitors; cut bounce rate 25% and lifted chat conversions 267%.
-- **NYU Stern** (2019) — MBA.
-- **Doximity** (2013–17) — originated Doximity Dialer as founding product lead. Dialer lets a physician call a patient from their own phone while the patient sees the office number, so the call is more likely to be answered and the physician's cell stays private. Nine years after I left, Dialer carries 300,000+ calls on an average workday across 250+ hospitals and health systems, and has ranked first in Best in KLAS for Telehealth Video five years running. I left as Head of Mobile Products & Growth.
-- **Epic** (2012–13) — technical services engineer for eight client organizations after installation: worked a 477-bed cancellation risk back to a reference account, brought a 134-year-old health system online, and co-led the PQRS federal quality-reporting group.
-- **Georgia Tech** (2009–12) — RNA research; first author on an ACS Symposium Series chapter (Vol. 1082, 2011) on the thermodynamics of sRNA–mRNA interactions.
+- **Andwise** (2022–24): co-founder and CEO. Software that read a physician's employment contract and flagged the clauses worth negotiating, with a named reviewer behind every analysis. Raised $240K and reached 1,200+ physician users and a 700-member community; wound down in 2024.
+- **Transcarent** (2021–22): Director of Product, Care Experiences. Directed four specialty-care programs: Surgery, Everyday Urgent Care, Behavioral Health and Oncology Care.
+- **CancerCompass** (2019–21): first product and technical hire at a Cancer Treatment Centers of America venture; led a 14-person R&D team. The platform served 30MM annual visitors; cut bounce rate 25% and lifted chat conversions 267%.
+- **NYU Stern** (2019): MBA.
+- **Doximity** (2013–17): originated Doximity Dialer as founding product lead. Dialer lets a physician call a patient from their own phone while the patient sees the office number, so the call is more likely to be answered and the physician's cell stays private. Nine years after I left, Dialer carries 300,000+ calls on an average workday across 250+ hospitals and health systems, and has ranked first in Best in KLAS for Telehealth Video five years running. I left as Head of Mobile Products & Growth.
+- **Epic** (2012–13): technical services engineer for eight client organizations after installation; worked a 477-bed cancellation risk back to a reference account, brought a 134-year-old health system online, and co-led the PQRS federal quality-reporting group.
+- **Georgia Tech** (2009–12): RNA research; first author on an ACS Symposium Series chapter (Vol. 1082, 2011) on the thermodynamics of sRNA–mRNA interactions.
 
 ## Contact
 
