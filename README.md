@@ -62,7 +62,7 @@ Refract is the open-source observation engine behind part of this workflow.
 - [Refract](https://github.com/refract-org/refract): typed change events from wiki revision histories. AGPL-3.0.
 - [Whether](https://whether.work): weekly hiring, spend and fundraising guidance from U.S. rate and credit data.
 - [Ethotechnics](https://ethotechnics.org): draft standards and tools for correcting automated systems after deployment.
-- [ism.wiki](https://ism.wiki): every lasting wording of a Wikipedia article's first sentence, dated, beside other languages and what AI models say.
+- [ism.wiki](https://ism.wiki): a dated, citable record of how Wikipedia defines things, free for anyone to question.
 - [The Crumple Zone](https://thecrumple.zone): essays on who pays when institutions fail people, and how to make them change.
 
 Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookkit](https://github.com/zz-plant/bookkit), [ci-guards](https://github.com/zz-plant/ci-guards), [cite-checker](https://github.com/zz-plant/cite-checker), [rendered-prose-lint](https://github.com/zz-plant/rendered-prose-lint), [astro-git-revisions](https://github.com/zz-plant/astro-git-revisions) and [fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair).
