@@ -2,7 +2,7 @@
 
 # Kanav Jain
 
-Independent product builder and researcher. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own. They share one aim: turning burdens people carry alone into shared tools that last.
+Independent product builder and researcher. I build healthcare technology that makes better care require less work, and I study why better tools can still add work. I spent 14 years in healthcare technology, at Epic, Doximity, CancerCompass, Transcarent and Andwise. Since 2024 I've been building the projects below on my own.
 
 <p>
   <a href="https://kanav.net">kanav.net</a> ·
@@ -15,19 +15,15 @@ Independent product builder and researcher. I spent 14 years in healthcare techn
 
 </div>
 
-## Stims
+## NextConsensus
 
-<a href="https://toil.fyi"><img src="docs/assets/stims.webp" alt="Stims playing Shifter's Curlique: the live editor opens beside the visual, a spin equation is added while it plays, and a share link carrying the edit is copied" width="720"></a>
+<a href="https://nextconsensus.com"><img src="docs/assets/nextconsensus.png" alt="The nextconsensus.com home page: 'What will FDA, NICE, or a payer do next?' beside a form for asking about a decision by date" width="720"></a>
 
-<sub>Play, edit, share. Shown at 2× speed.</sub>
+NextConsensus registers the probability that the FDA, NICE, a guideline committee or a payer acts by a set date. Each forecast is built from that body's own review record, hashed and registered before its deadline, and scored in public once the outcome is adjudicated. It's for market access, HEOR and regulatory teams working to a date.
 
-Plays the original MilkDrop `.milk` presets in the browser, with no conversion step. The catalog has 1,787 presets, and audio can come from a browser tab, a YouTube link, the microphone, a local file or a built-in demo loop.
+Refract is the open-source observation engine behind part of this workflow.
 
-The editor opens a preset's source while it runs, with completions, compiler diagnostics, and sliders for zoom, warp, rotation and decay. The address bar holds the whole session, edits included, so a copied link opens the edited preset for anyone. Presets measured as frequent flashers carry a warning and can be hidden. For live sets there is WebMIDI controller mapping, a two-preset cue monitor and a projector window.
-
-Three parts are on npm: `milkdrop-toolchain` (parser, EEL2 interpreter and JIT, shader translation to GLSL and WGSL), `eel-conformance` (82 portable test cases for the preset expression language) and `flash-guard` (WCAG 2.3.1 flash analysis).
-
-[**toil.fyi**](https://toil.fyi) · [zz-plant/stims](https://github.com/zz-plant/stims) · Unlicense
+[nextconsensus.com](https://nextconsensus.com) · [Registered forecasts](https://nextconsensus.com/forecast/) · [github.com/nextconsensus](https://github.com/nextconsensus)
 
 ---
 
@@ -45,27 +41,37 @@ Ambit is also an MCP server. An agent can ask what it can do before it tries, an
 
 ---
 
-## NextConsensus
+## Governance and infrastructure
 
-<a href="https://nextconsensus.com"><img src="docs/assets/nextconsensus.png" alt="The nextconsensus.com home page: 'What will FDA, NICE, or a payer do next?' beside a form for asking about a decision by date" width="720"></a>
-
-NextConsensus registers the probability that the FDA, NICE, a guideline committee or a payer acts by a set date. Each forecast is built from that body's own review record, hashed and registered before its deadline, and scored in public once the outcome is adjudicated. It's for market access, HEOR and regulatory teams working to a date.
-
-Refract is the open-source observation engine behind part of this workflow.
-
-[nextconsensus.com](https://nextconsensus.com) · [Registered forecasts](https://nextconsensus.com/forecast/) · [github.com/nextconsensus](https://github.com/nextconsensus)
+- **Ethotechnics**: draft standards and tools for correcting automated systems after deployment. [ethotechnics.org](https://ethotechnics.org) · [zz-plant/ethotechnics.org](https://github.com/zz-plant/ethotechnics.org)
+- **Refract**: typed change events from wiki revision histories. [github.com/refract-org/refract](https://github.com/refract-org/refract) · AGPL-3.0
+- **Fast Harm, Slow Repair**: a draft protocol for testing whether a healthcare AI workflow really corrects itself after its record turns out to be wrong. [github.com/zz-plant/fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair)
 
 ---
 
-## Other projects
+## Lab and elsewhere
 
-- [Refract](https://github.com/refract-org/refract): typed change events from wiki revision histories. AGPL-3.0.
+### Stims
+
+<a href="https://toil.fyi"><img src="docs/assets/stims.webp" alt="Stims playing Shifter's Curlique: the live editor opens beside the visual, a spin equation is added while it plays, and a share link carrying the edit is copied" width="720"></a>
+
+<sub>Play, edit, share. Shown at 2× speed.</sub>
+
+Plays the original MilkDrop `.milk` presets in the browser, with no conversion step. The catalog has 1,787 presets, and audio can come from a browser tab, a YouTube link, the microphone, a local file or a built-in demo loop.
+
+The editor opens a preset's source while it runs, with completions, compiler diagnostics, and sliders for zoom, warp, rotation and decay. The address bar holds the whole session, edits included, so a copied link opens the edited preset for anyone. Presets measured as frequent flashers carry a warning and can be hidden. For live sets there is WebMIDI controller mapping, a two-preset cue monitor and a projector window.
+
+Three parts are on npm: `milkdrop-toolchain` (parser, EEL2 interpreter and JIT, shader translation to GLSL and WGSL), `eel-conformance` (82 portable test cases for the preset expression language) and `flash-guard` (WCAG 2.3.1 flash analysis).
+
+[**toil.fyi**](https://toil.fyi) · [zz-plant/stims](https://github.com/zz-plant/stims) · Unlicense
+
+### Other projects
+
 - [Whether](https://whether.work): weekly hiring, spend and fundraising guidance from U.S. rate and credit data.
-- [Ethotechnics](https://ethotechnics.org): draft standards and tools for correcting automated systems after deployment.
 - [ism.wiki](https://ism.wiki): a dated, citable record of how Wikipedia defines things, free for anyone to question.
 - [The Crumple Zone](https://thecrumple.zone): essays on who pays when institutions fail people, and how to make them change.
 
-Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookkit](https://github.com/zz-plant/bookkit), [ci-guards](https://github.com/zz-plant/ci-guards), [cite-checker](https://github.com/zz-plant/cite-checker), [rendered-prose-lint](https://github.com/zz-plant/rendered-prose-lint), [astro-git-revisions](https://github.com/zz-plant/astro-git-revisions) and [fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair).
+Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookkit](https://github.com/zz-plant/bookkit), [ci-guards](https://github.com/zz-plant/ci-guards), [cite-checker](https://github.com/zz-plant/cite-checker), [rendered-prose-lint](https://github.com/zz-plant/rendered-prose-lint) and [astro-git-revisions](https://github.com/zz-plant/astro-git-revisions).
 
 ---
 
@@ -75,7 +81,7 @@ Smaller tools: [tenant-tools](https://github.com/zz-plant/tenant-tools), [bookki
 - **Transcarent** (2021–22): Director of Product, Care Experiences. Directed four specialty-care programs: Surgery, Everyday Urgent Care, Behavioral Health and Oncology Care.
 - **CancerCompass** (2019–21): first product and technical hire at a Cancer Treatment Centers of America venture; led a 14-person R&D team. The platform served 30MM annual visitors; cut bounce rate 25% and lifted chat conversions 267%.
 - **NYU Stern** (2019): MBA.
-- **Doximity** (2013–17): originated Doximity Dialer as founding product lead. Dialer lets a physician call a patient from their own phone while the patient sees the office number, so the call is more likely to be answered and the physician's cell stays private. Nine years after I left, Dialer carries 300,000+ calls on an average workday across 250+ hospitals and health systems, and has ranked first in Best in KLAS for Telehealth Video five years running. I left as Head of Mobile Products & Growth.
+- **Doximity** (2013–17): launched Doximity Dialer as founding PM. Dialer lets a physician call a patient from their own phone while the patient sees the office number, so the call is more likely to be answered and the physician's cell stays private. Clinicians still make 300,000+ calls on an average workday, years after I left in 2017. I left as Head of Mobile Products & Growth.
 - **Epic** (2012–13): technical services engineer for eight client organizations after installation; worked a 477-bed cancellation risk back to a reference account, brought a 134-year-old health system online, and co-led the PQRS federal quality-reporting group.
 - **Georgia Tech** (2009–12): RNA research; first author on an ACS Symposium Series chapter (Vol. 1082, 2011) on the thermodynamics of sRNA–mRNA interactions.
 
