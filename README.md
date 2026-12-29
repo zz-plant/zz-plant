@@ -49,7 +49,7 @@ Ambit is also an MCP server. An agent can ask what it can do before it tries, an
 - **tear-health**: tests what a clinical AI agent does when the patient's chart changes partway through a task. All patients are made up. [Replay a failure](https://zz-plant.github.io/tear-health/replay/) · [zz-plant/tear-health](https://github.com/zz-plant/tear-health) · MIT
 - **Clinical Calculation Evidence**: a "show your work" record for medical math, so a dose or score can be replayed and checked offline. Early draft, not for clinical use. [zz-plant/clinical-calculation-evidence](https://github.com/zz-plant/clinical-calculation-evidence) · Apache-2.0
 - **Cedar Never-Allow**: proves that a set of Cedar access policies can never allow a request you've ruled out, or shows you the exact request that gets through. [zz-plant/cedar-never-allow](https://github.com/zz-plant/cedar-never-allow) · Apache-2.0
-- **Refract**: `git log` for public knowledge. Shows how a wiki page's sentences and citations changed, revision by revision, as data you can check. [zz-plant/refract](https://github.com/zz-plant/refract) · AGPL-3.0
+- **Refract**: Shows how a wiki page's sentences and citations changed, revision by revision, as data you can check. [zz-plant/refract](https://github.com/zz-plant/refract) · AGPL-3.0
 - **Fast Harm, Slow Repair**: a draft protocol for testing whether a healthcare AI workflow really corrects itself after its record turns out to be wrong. [zz-plant/fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair)
 
 ---
@@ -78,7 +78,7 @@ Three parts are on npm: `milkdrop-toolchain` (parser, EEL2 interpreter and JIT, 
 - [Tenant Tools](https://tenants.kanav.net): repair notices and shared records for renters, and the city's records for any Chicago building. [zz-plant/tenant-tools](https://github.com/zz-plant/tenant-tools)
 - [Andwise](https://joinandwise.com): free tools for U.S. doctors on contracts, loans, pay and leave. They run in the browser and nothing is uploaded.
 - [Video Night](https://vn.kanav.net): music videos with timed facts beside the player, each linked to its source.
-- [channel.kanav.net](https://channel.kanav.net): live channels of music a computer writes while you listen, with visuals that know what's coming next.
+- [channel.kanav.net](https://channel.kanav.net): live channels of music a computer writes while you listen, with visuals drawn from the notes before they play.
 
 Smaller tools: [bookkit](https://github.com/zz-plant/bookkit), [ci-guards](https://github.com/zz-plant/ci-guards), [cite-checker](https://github.com/zz-plant/cite-checker), [rendered-prose-lint](https://github.com/zz-plant/rendered-prose-lint) and [astro-git-revisions](https://github.com/zz-plant/astro-git-revisions).
 
