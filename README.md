@@ -44,6 +44,7 @@ Ambit is also an MCP server. An agent can ask what it can do before it tries, an
 ## Governance and infrastructure
 
 - **Ethotechnics**: draft standards and tools for correcting automated systems after deployment. [ethotechnics.org](https://ethotechnics.org) · [zz-plant/ethotechnics.org](https://github.com/zz-plant/ethotechnics.org)
+- **tear-health**: tests what a clinical AI agent does when the patient's chart changes partway through a task. All patients are made up. [Replay a failure](https://zz-plant.github.io/tear-health/replay/) · [zz-plant/tear-health](https://github.com/zz-plant/tear-health) · MIT
 - **Refract**: typed change events from wiki revision histories. [github.com/refract-org/refract](https://github.com/refract-org/refract) · AGPL-3.0
 - **Fast Harm, Slow Repair**: a draft protocol for testing whether a healthcare AI workflow really corrects itself after its record turns out to be wrong. [github.com/zz-plant/fast-harm-slow-repair](https://github.com/zz-plant/fast-harm-slow-repair)
 
