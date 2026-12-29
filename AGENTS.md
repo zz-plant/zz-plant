@@ -31,7 +31,7 @@ This repository renders the GitHub profile README for the user **zz-plant** (Kan
 
 ## Regenerating captures
 
-Where a project's own repo publishes a current capture, copy it rather than re-recording: `ambit.gif` is ambit's `docs/assets/capability-graph-demo.gif` and `stims.webp` is stims' `docs/assets/clips/stims-workflow.mp4` at 2× speed. The NextConsensus image is forecast FF-001 (1280×800 viewport, captured at 1.6×, cropped to the record), with three numbered marks explained in the caption under it. A forecast page stays true until its deadline, July 31, 2027; the home page changes too often to picture. Retake it when FF-001 resolves.
+Where a project's own repo publishes a current capture, copy it rather than re-recording: `ambit.gif` is ambit's `docs/assets/capability-graph-demo.gif` and `stims.webp` is stims' `docs/assets/clips/stims-workflow.mp4` at 2× speed. The NextConsensus image is forecast FF-001 (1280×800 viewport, captured at 1.6×, cropped above the timeline, whose "days left" line goes out of date the next day), with three numbered marks explained in the caption under it. A forecast page stays true until its deadline, July 31, 2027; the home page changes too often to picture. Retake it when FF-001 resolves.
 
 If a listed project is promoted to a section, its capture comes from the same kind of source: whether's `docs/assets/screens/weekly-brief-*.png`, refract's `apps/docs/docs/assets/refract-ui-diff.png`, and a home-page screenshot as above for The Crumple Zone and Ethotechnics.
 

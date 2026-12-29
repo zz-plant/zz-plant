@@ -17,7 +17,7 @@ Independent product builder and researcher. I build healthcare technology that m
 
 ## NextConsensus
 
-<a href="https://nextconsensus.com/forecast/ff-001/"><img src="docs/assets/nextconsensus.png" alt="Forecast FF-001 on nextconsensus.com, with three numbered marks. 1: We say 75%. 2: three simpler guesses, a base rate of 62%, the calendar alone at 40%, and the same evidence without the method at 80%. 3: a timeline from August 17, 2026, when it was registered, to the July 31, 2027 deadline" width="720"></a>
+<a href="https://nextconsensus.com/forecast/ff-001/"><img src="docs/assets/nextconsensus.png" alt="Forecast FF-001 on nextconsensus.com, with three numbered marks. 1: We say 75%. 2: three simpler guesses, a base rate of 62%, the calendar alone at 40%, and the same evidence without the method at 80%. 3: open until July 31, 2027" width="720"></a>
 
 <sub><b>1</b> The number, registered before the deadline. <b>2</b> Simpler guesses to score it against. <b>3</b> The day it has to be right by.</sub>
 
